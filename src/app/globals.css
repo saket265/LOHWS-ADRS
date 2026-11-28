@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #e8562a;
+  --brand-d: #c4411a;
+  --brand-terracotta: #de885d;
+  --ink: #1f2937;
+  --muted: #6b7280;
+  --dark: #1c120d;
+  --tint: #fff4ee;
+  --canvas: #fbf7ee;
+  --line: #f1dfd4;
+  --accent: #f5a623;
+  --teal: #0f766e;
+  --r: 16px;
+  --shadow: 0 10px 30px rgba(28, 18, 13, 0.1);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  color: var(--ink);
+  line-height: 1.65;
+  background: #ffffff;
+  overflow-x: hidden;
+}
+
+.container-custom {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+
+@media (min-width: 640px) {
+  .container-custom {
+    padding-inline: 1.5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .container-custom {
+    padding-inline: 2rem;
+  }
+}
+
+/* Custom button classes from mockup */
+.btn-accent {
+  background: var(--brand);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(232, 86, 42, 0.35);
+  transition: all 0.25s ease;
+}
+.btn-accent:hover {
+  background: var(--brand-d);
+  transform: translateY(-2px);
+}
+
+.btn-teal {
+  background: var(--teal);
+  color: #fff;
+  transition: all 0.25s ease;
+}
+.btn-teal:hover {
+  background: #0d5f58;
+  transform: translateY(-2px);
+}
+
+.btn-outline-brand {
+  border: 2px solid var(--brand);
+  color: var(--brand);
+  background: #fff;
+  transition: all 0.2s ease;
+}
+.btn-outline-brand:hover {
+  background: var(--tint);
+}
