@@ -36,7 +36,7 @@ const slides: Slide[] = [
     description: 'Teaching, mentoring and school-kit distribution for children from slums, villages and orphanages.',
     primaryBtn: { text: 'See our programs', href: '#programs' },
     secondaryBtn: { text: 'Sponsor a school kit', href: '#donate' },
-    bgImage: 'https://lohws.netlify.app/images/field/edu1.jpg'
+    bgImage: '/images/hero-education-drive.jpg'
   },
   {
     id: 3,
@@ -46,7 +46,7 @@ const slides: Slide[] = [
     description: 'Health awareness, check-up camps, blood-donation drives and basic care for people who need it most.',
     primaryBtn: { text: 'Join a drive', href: '#volunteer' },
     secondaryBtn: { text: 'Donate', href: '#donate' },
-    bgImage: 'https://lohws.netlify.app/images/field/health1.jpg'
+    bgImage: '/images/hero-blood-donation.jpg'
   }
 ];
 
