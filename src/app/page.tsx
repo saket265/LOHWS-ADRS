@@ -697,16 +697,17 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 9. PARTNER WITH US (CSR REMOVED) */}
+      {/* 9. PARTNER WITH US */}
       <section id="partner" className="py-20 bg-white">
         <div className="container-custom grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
           <div className="space-y-5">
             <span className="text-xs font-bold uppercase tracking-wider text-[#e8562a]">Partner With Us</span>
             <h2 className="text-3xl md:text-4xl font-extrabold text-[#1c120d]">Grow the Light Together</h2>
             <p className="text-sm text-neutral-600 leading-relaxed">
-              Institutions, schools, clubs and individuals can partner with LOHWS in many ways. Select an option and send us your inquiry.
+              Companies, institutions, schools, clubs and individuals can partner with LOHWS in many ways. Select an option and send us your inquiry.
             </p>
             <ul className="space-y-2.5 text-xs text-neutral-700 font-medium">
+              <li className="flex items-center gap-2"><Check className="w-4 h-4 text-[#e8562a]" /> Corporate CSR Partnership for education &amp; health drives</li>
               <li className="flex items-center gap-2"><Check className="w-4 h-4 text-[#e8562a]" /> Open a LOHWS branch in your city</li>
               <li className="flex items-center gap-2"><Check className="w-4 h-4 text-[#e8562a]" /> Install a donation box at your shop or office</li>
               <li className="flex items-center gap-2"><Check className="w-4 h-4 text-[#e8562a]" /> Sponsor school kits for an entire classroom</li>
@@ -810,6 +811,7 @@ export default function HomePage() {
                     onChange={(e) => setPartnerType(e.target.value)}
                     className="w-full p-2.5 rounded-xl border border-[#f1dfd4] bg-white font-medium focus:outline-none focus:border-[#e8562a]"
                   >
+                    <option value="CSR Partnership">CSR Partnership</option>
                     <option value="Open a Branch">Open a Branch</option>
                     <option value="Install a Donation Box">Install a Donation Box</option>
                     <option value="Sponsor School Kits">Sponsor School Kits</option>

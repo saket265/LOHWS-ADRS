@@ -201,6 +201,9 @@ export default function Header() {
             </button>
             <div className="absolute top-full -left-12 w-64 bg-white shadow-xl rounded-xl border border-neutral-100 p-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible translate-y-2 group-hover:translate-y-0 transition-all duration-200 z-50">
               <Link href="/#partner" className="block px-3 py-2 text-xs font-medium text-neutral-700 hover:bg-[#fff4ee] hover:text-[#e8562a] rounded-lg">
+                CSR Partnership
+              </Link>
+              <Link href="/#partner" className="block px-3 py-2 text-xs font-medium text-neutral-700 hover:bg-[#fff4ee] hover:text-[#e8562a] rounded-lg">
                 Open a LOHWS Branch
               </Link>
               <Link href="/#volunteer" className="block px-3 py-2 text-xs font-medium text-neutral-700 hover:bg-[#fff4ee] hover:text-[#e8562a] rounded-lg">
@@ -366,9 +369,26 @@ export default function Header() {
           <Link href="/#highlights" onClick={() => setMobileMenuOpen(false)} className="block py-2 text-neutral-700">
             Highlights & Awards
           </Link>
-          <Link href="/#partner" onClick={() => setMobileMenuOpen(false)} className="block py-2 text-neutral-700">
-            Partner With Us (No CSR)
-          </Link>
+          {/* Mobile Partner With Us Submenu */}
+          <div>
+            <button
+              onClick={() => toggleMobileSubmenu('partner')}
+              className="w-full flex items-center justify-between py-2 text-neutral-700 font-medium"
+            >
+              <span>Partner With Us</span>
+              <ChevronDown className={`w-4 h-4 transition-transform ${mobileSubmenu === 'partner' ? 'rotate-180' : ''}`} />
+            </button>
+            {mobileSubmenu === 'partner' && (
+              <div className="pl-4 py-1 space-y-2 text-xs text-neutral-600">
+                <Link href="/#partner" onClick={() => setMobileMenuOpen(false)} className="block py-1 font-medium">CSR Partnership</Link>
+                <Link href="/#partner" onClick={() => setMobileMenuOpen(false)} className="block py-1">Open a LOHWS Branch</Link>
+                <Link href="/#volunteer" onClick={() => setMobileMenuOpen(false)} className="block py-1">Join as Volunteer</Link>
+                <Link href="/#partner" onClick={() => setMobileMenuOpen(false)} className="block py-1">Install a Donation Box</Link>
+                <Link href="/#partner" onClick={() => setMobileMenuOpen(false)} className="block py-1">Sponsor School Kits</Link>
+                <Link href="/#partner" onClick={() => setMobileMenuOpen(false)} className="block py-1">Request for Camp / Rally</Link>
+              </div>
+            )}
+          </div>
           <Link href="/#contact" onClick={() => setMobileMenuOpen(false)} className="block py-2 text-neutral-700">
             Contact
           </Link>
